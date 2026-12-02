@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "704934322111",
+    "project_id": "cobafirebase-b9ed5",
+    "storage_bucket": "cobafirebase-b9ed5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:704934322111:android:027c6878fe09c1f4b44b0a",
+        "android_client_info": {
+          "package_name": "com.example.cobafirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8Qa08FY7sefl-gbsitQsaOHfMG-CGVYE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
