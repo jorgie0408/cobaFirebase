@@ -3,31 +3,67 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="16dp"
-    android:background="#FFFFFF">
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="DAFTAR PROVINSI DAN IBU KOTA"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <ImageView
+        android:id="@+id/ivUpload"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:src="@drawable/ic_launcher_background"
+        android:scaleType="centerCrop"
+        android:contentDescription="Pilih gambar provinsi"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="#EEEEEE" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tekan gambar untuk memilih dari galeri atau kamera"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="12dp" />
 
     <EditText
         android:id="@+id/etProvinsi"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Masukkan Nama Provinsi"
+        android:hint="Nama Provinsi"
         android:inputType="textCapWords"
-        android:padding="12dp" />
+        android:layout_marginBottom="8dp" />
 
     <EditText
         android:id="@+id/etIbukota"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Masukkan Nama Ibukota"
+        android:hint="Nama Ibu Kota"
         android:inputType="textCapWords"
-        android:padding="12dp" />
+        android:layout_marginBottom="12dp" />
 
     <Button
         android:id="@+id/btSimpan"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Simpan"
-        android:layout_marginTop="8dp" />
+        android:text="Simpan Data" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Daftar Provinsi"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp" />
 
     <ListView
         android:id="@+id/lvData"
@@ -35,7 +71,6 @@
         android:layout_height="0dp"
         android:layout_weight="1"
         android:divider="#DDDDDD"
-        android:dividerHeight="1dp"
-        android:paddingTop="12dp" />
+        android:dividerHeight="1dp" />
 
 </LinearLayout>
